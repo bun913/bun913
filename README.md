@@ -64,6 +64,7 @@ Pleae look at [Speaker Deck](https://speakerdeck.com/bun913).
 | ASTQB Advanced Level Technical Test Analyst | 2024/5  |
 | ASTQB Advanced Level Test Automation Engineering | 2025/7  |
 | ASTQB Specialist Level Testing with Generative AI | 2025/8  |
+| ASTQB Certified Mobile Tester | 2026/12 |
 
 ### :shield: Security
 
